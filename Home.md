@@ -7,10 +7,15 @@ I figured it might be a good idea to write some sort of a tutorial that explains
 ## Copying the Files
 
 How to use DeClassified:
+
 (as originally written for the internal alphas)
+
 (on a German keyboard)
+
 (by a drunken Eris)
+
 (with my left pinky)
+
 (blindfolded)
 
 To even start you off, you'll first need to copy over the skin files from your skin, to the "skin" folder inside DeClassified.
